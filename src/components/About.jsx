@@ -70,7 +70,7 @@ function About() {
 
             <p className="text-gray-600 leading-8">
               My interests include React, Spring Boot, Flutter,
-              Java, Python, SQL, Data Analytics, and Cloud Computing.
+              Java, Python, SQL, Data Analytics,web development and Cloud Computing.
               I'm currently preparing for software developer and data analyst roles.
             </p>
 
