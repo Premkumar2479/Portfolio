@@ -13,7 +13,7 @@ function Contact() {
           className="text-center"
         >
           <h2 className="text-5xl font-bold">
-            Contact Me
+            Contact Me : Prem Kumar <span className="text-blue-600">Patel</span>
           </h2>
 
           <p className="mt-4 text-gray-600">
